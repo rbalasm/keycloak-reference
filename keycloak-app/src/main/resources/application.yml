@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: keycloak-app
+  security:
+    oauth2:
+      resourceserver:
+        jwt:
+          issuer-uri: http://localhost:9090/realms/demo-realm  # Keycloak realm issuer
+          # or use jwk-set-uri if issuer discovery does not work:
+          # jwk-set-uri: http://localhost:9090/realms/demo-realm/protocol/openid-connect/certs
+
+keycloak:
+  token-uri: http://localhost:9090/realms/demo-realm/protocol/openid-connect/token
+  client-id: demo-api
+  keystore:
+    path: /Users/rbalasm/Workspace/reference/keycloak-reference/keycloak-app/rsa-keys/jwt-keystore.p12
+    password: changeit
+    alias: demo-api
+
+logging:
+  level:
+    org:
+      springframework:
+        security: DEBUG

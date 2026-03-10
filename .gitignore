@@ -1,0 +1,9 @@
+.idea/
+.vscode/
+target/
+.DS_Store
+.project
+.classpath
+.settings/
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
